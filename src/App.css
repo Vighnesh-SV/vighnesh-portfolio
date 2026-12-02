@@ -73,8 +73,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--copper); outlin
 .board-bottom { position: absolute; right: 17px; bottom: 15px; left: 17px; }
 .monogram-composition { position: absolute; inset: 45px 15px 34px; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(112px, .88fr); align-items: center; gap: 12px; }
 .monogram-composition::after { position: absolute; top: 13%; bottom: 13%; left: 57%; width: 1px; background: rgba(234,232,223,.25); content: ''; }
-.monogram-giant { position: relative; z-index: 1; justify-self: center; font: clamp(92px, 10vw, 146px)/.8 var(--serif); letter-spacing: -.12em; }
-.monogram-giant > span { color: var(--olive); }
+.monogram-giant { position: relative; z-index: 1; justify-self: center; white-space: nowrap; font: clamp(92px, 10vw, 146px)/.8 var(--serif); font-variant-ligatures: none; letter-spacing: 0; }
+.monogram-letter { display: inline-block; }
+.monogram-letter + .monogram-letter { margin-left: .075em; }
+.monogram-dot { display: inline-block; margin-left: -.035em; color: var(--olive); }
 .hero-interest-list { display: flex; flex-direction: column; gap: 0; padding-left: 15px; }
 .hero-interest-list span { display: flex; align-items: baseline; gap: 9px; padding: 12px 0; border-top: 1px solid rgba(234,232,223,.2); color: #e8e5d9; font: 8px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
 .hero-interest-list span:last-child { border-bottom: 1px solid rgba(234,232,223,.2); }
@@ -206,6 +208,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--copper); outlin
   .section-heading { grid-template-columns: 120px 1fr auto; }
   .skills-grid { grid-template-columns: repeat(3, 1fr); }
   .timeline { margin-left: 120px; }
+  .monogram-giant { font-size: clamp(44px, 6.8vw, 68px); }
 }
 
 @media (max-width: 760px) {
@@ -226,6 +229,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--copper); outlin
   .hero-description { font-size: 13px; }
   .hero-aside { max-width: 560px; }
   .hero-monogram-board { height: 296px; }
+  .monogram-giant { font-size: clamp(70px, 15vw, 112px); }
   .section-heading { display: grid; grid-template-columns: 1fr auto; gap: 8px 14px; align-items: start; margin-bottom: 31px; }
   .section-heading > .section-no { grid-column: 1 / -1; padding-top: 0; }
   .section-heading h2 { font-size: clamp(47px, 10vw, 65px); }
@@ -273,7 +277,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--copper); outlin
   .social-links { gap: 12px; }
   .social-links a { font-size: 8px; }
   .hero-monogram-board { height: 270px; }
-  .monogram-giant { font-size: clamp(74px, 22vw, 100px); }
+  .monogram-giant { font-size: clamp(40px, 12vw, 64px); }
   .board-top, .board-bottom { font-size: 6px; }
   .section-heading h2 { font-size: 46px; }
   .heading-aside { max-width: 135px; font-size: 8px; }

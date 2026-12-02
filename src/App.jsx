@@ -91,7 +91,7 @@ function App() {
           <div className="hero-aside">
             <div className="hero-monogram-board">
               <div className="board-top"><span>FIELD NOTES&nbsp; / &nbsp;01—03</span><span>SVV · 2028</span></div>
-              <div className="monogram-composition"><span className="monogram-giant">SVV<span>.</span></span><div className="hero-interest-list"><span><i>01</i> Intelligence</span><span><i>02</i> Infrastructure</span><span><i>03</i> Systems</span></div></div>
+              <div className="monogram-composition"><span className="monogram-giant" aria-hidden="true"><span className="monogram-letter">S</span><span className="monogram-letter">V</span><span className="monogram-letter">V</span><span className="monogram-dot">.</span></span><div className="hero-interest-list"><span><i>01</i> Intelligence</span><span><i>02</i> Infrastructure</span><span><i>03</i> Systems</span></div></div>
               <div className="board-bottom"><span>LEARNING BY BUILDING</span><span>THINKING IN SYSTEMS</span></div>
             </div>
             <div className="hero-academics"><div><span className="mono">CURRENT STUDY</span><strong>B.Tech Computer Science</strong><span>Cloud Computing · {profile.university}</span></div><div className="hero-cgpa"><strong>9.38</strong><span>CGPA / 10</span></div></div>
