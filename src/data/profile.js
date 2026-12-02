@@ -1,0 +1,15 @@
+export const profile = {
+  name: 'Suthapalli Venkat Vighnesh',
+  initials: 'SVV',
+  github: 'https://github.com/Vighnesh-SV',
+  linkedin: 'https://www.linkedin.com/in/venkat-vighnesh-suthapalli-35086b336/',
+  leetcode: 'https://leetcode.com/u/Vighnesh0811/',
+  email: 'suthapalli.vighnesh@gmail.com',
+  phone: '+91 9398870827',
+  university: 'SRM University AP',
+  degree: 'B.Tech Computer Science and Engineering',
+  specialization: 'Cloud Computing',
+  graduation: '2028',
+  cgpa: '9.38/10',
+  githubUsername: 'Vighnesh-SV',
+}

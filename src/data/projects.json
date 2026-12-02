@@ -1,0 +1,38 @@
+[
+  {
+    "number": "01",
+    "name": "SecurityPolicyAI",
+    "category": "AI / ML · Security",
+    "description": "A source-grounded security-awareness assistant. It retrieves from trusted security guidance and threat feeds, then checks citations and links before a separate model review and human approval.",
+    "technologies": ["Python", "FastAPI", "Gemini", "ChromaDB", "Firecrawl"],
+    "repository": "SecurityPolicyAI",
+    "demo": null
+  },
+  {
+    "number": "02",
+    "name": "FinSense",
+    "category": "Software Engineering · Finance",
+    "description": "A JavaFX personal-finance application with an explainable purchase advisor. Its rule engine weighs income, spending, goals and commitments to return a recommendation with reasons.",
+    "technologies": ["Java 21", "JavaFX", "JDBC", "MySQL 8", "JUnit 5"],
+    "repository": "FinSense",
+    "demo": null
+  },
+  {
+    "number": "03",
+    "name": "Enhanced APT-Hunter",
+    "category": "Cybersecurity · AI / ML",
+    "description": "Extends Windows event-log threat hunting with optional Random Forest or heuristic scoring, temporal event correlation, MITRE ATT&CK mapping and analyst-facing investigation guidance.",
+    "technologies": ["Python", "scikit-learn", "Pandas", "Windows Event Logs", "MITRE ATT&CK"],
+    "repository": "APT-Hunter-CSV",
+    "demo": null
+  },
+  {
+    "number": "04",
+    "name": "Superscalar Simulator",
+    "category": "Computer Architecture",
+    "description": "An interactive RISC-style processor simulator that traces dependencies and schedules instructions across configurable pipelines, then compares throughput, stalls and hardware choices.",
+    "technologies": ["Python", "FastAPI", "JavaScript", "HTML", "Docker"],
+    "repository": "superscalar-simulator",
+    "demo": "https://vighnesh-sv.github.io/superscalar-simulator/"
+  }
+]

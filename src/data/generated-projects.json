@@ -1,0 +1,50 @@
+{
+  "username": "Vighnesh-SV",
+  "generatedAt": "2026-12-02T15:29:09.065Z",
+  "repositories": [
+    {
+      "name": "SecurityPolicyAI",
+      "url": "https://github.com/Vighnesh-SV/SecurityPolicyAI",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-25T17:40:07Z",
+      "homepage": "",
+      "readmeExcerpt": "SecurityPolicy AI: Security Awareness Content Assistant Keeps security awareness content current (Firecrawl + live feeds), consistent (Memento memory), and targeted (real behaviour telemetry). Gemini writes it, and a judge model checks it before review. Run it locally (Windows) Double-click start.bat. The first run ins"
+    },
+    {
+      "name": "FinSense",
+      "url": "https://github.com/Vighnesh-SV/FinSense",
+      "language": "Java",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-16T16:37:23Z",
+      "homepage": "",
+      "readmeExcerpt": "💸 FinSense Financial Intelligent Decision System Spend Wisely · Decide Smartly · Save Better A smart Java desktop app that helps users manage money and make better purchase decisions. --- 🌟 What is FinSense? FinSense goes beyond expense tracking. It analyses a user's income, expenses, savings, commitments, goals, and"
+    },
+    {
+      "name": "APT-Hunter-CSV",
+      "url": "https://github.com/Vighnesh-SV/APT-Hunter-CSV",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-08-06T17:10:48Z",
+      "homepage": "",
+      "readmeExcerpt": "Enhanced APT-Hunter (Research Project) This repository is a modified version of the original APT-Hunter project. Enhancements This research version adds: - Windows-APT 2025 dataset support - DatasetLoader for Wazuh/Elasticsearch exports - Random Forest-based ML prediction - Event correlation engine - MITRE ATT&CK mappi"
+    },
+    {
+      "name": "superscalar-simulator",
+      "url": "https://github.com/Vighnesh-SV/superscalar-simulator",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-11-12T08:53:14Z",
+      "homepage": "https://vighnesh-sv.github.io/superscalar-simulator/",
+      "readmeExcerpt": "Superscalar CPU Instruction Scheduling and Performance Simulator Live demo: https://vighnesh-sv.github.io/superscalar-simulator/ This Computer Architecture and Organization project models a superscalar processor executing a simplified RISC-style program. It detects dependencies and resource conflicts, schedules instruc"
+    }
+  ]
+}
