@@ -82,16 +82,16 @@ function App() {
         <div className="hero-grid">
           <div className="hero-copy">
             <p className="hero-kicker">AI / ML ENTHUSIAST&nbsp; · &nbsp;CLOUD COMPUTING</p>
-            <h1>Building towards<br/><em>intelligence.</em></h1>
+            <h1>Exploring<br/><em>intelligence.</em></h1>
             <p className="hero-name">{profile.name}</p>
-            <p className="hero-description">A Computer Science undergraduate interested in AI/ML and intelligent systems, with Cloud Computing as my academic specialization.</p>
+            <p className="hero-description">Interested in how intelligent systems are built, deployed and made useful — from machine learning ideas to the cloud infrastructure underneath.</p>
             <div className="hero-actions"><a className="button button-olive" href="#projects">Explore selected work <ArrowDownRight size={16} aria-hidden="true"/></a><a className="button button-outline" href="#contact">Get in touch <ArrowRight size={16} aria-hidden="true"/></a></div>
             <div className="social-links"><a href={profile.github} target="_blank" rel="noopener noreferrer"><Code2 size={15} aria-hidden="true"/> GitHub <ArrowUpRight size={12} aria-hidden="true"/></a><a href={profile.linkedin} target="_blank" rel="noopener noreferrer"><BriefcaseBusiness size={15} aria-hidden="true"/> LinkedIn <ArrowUpRight size={12} aria-hidden="true"/></a><a href={`${import.meta.env.BASE_URL}resume.pdf`} download><ArrowDown size={14} aria-hidden="true"/> Resume</a></div>
           </div>
           <div className="hero-aside">
             <div className="hero-monogram-board">
               <div className="board-top"><span>FIELD NOTES&nbsp; / &nbsp;01—03</span><span>SVV · 2028</span></div>
-              <div className="monogram-composition"><span className="monogram-giant">SV<span>.</span></span><span className="orbit orbit-outer"/><span className="orbit orbit-inner"/><i className="orbit-point point-one"/><i className="orbit-point point-two"/><i className="orbit-point point-three"/><span className="orbit-tag tag-ml">INTELLIGENCE</span><span className="orbit-tag tag-cloud">CLOUD</span><span className="orbit-tag tag-systems">SYSTEMS</span></div>
+              <div className="monogram-composition"><span className="monogram-giant">SVV<span>.</span></span><div className="hero-interest-list"><span><i>01</i> Intelligence</span><span><i>02</i> Infrastructure</span><span><i>03</i> Systems</span></div></div>
               <div className="board-bottom"><span>LEARNING BY BUILDING</span><span>THINKING IN SYSTEMS</span></div>
             </div>
             <div className="hero-academics"><div><span className="mono">CURRENT STUDY</span><strong>B.Tech Computer Science</strong><span>Cloud Computing · {profile.university}</span></div><div className="hero-cgpa"><strong>9.38</strong><span>CGPA / 10</span></div></div>
@@ -113,7 +113,7 @@ function App() {
       </section>
 
       <section className="projects section-shell section-pad" id="projects">
-        <div className="section-heading"><span className="section-no">03 / SELECTED WORK</span><h2>Projects with<br/><em>something to learn.</em></h2><p className="heading-aside">A selection of projects, experiments and research<br/>exploring different areas of technology.</p></div>
+        <div className="section-heading"><span className="section-no">03 / SELECTED WORK</span><h2>Selected<br/><em>work.</em></h2><p className="heading-aside">A selection of projects, experiments and research<br/>exploring different areas of technology.</p></div>
         <div className="project-grid">{projects.map((project) => <ProjectCard key={project.repository} project={project} repository={repositoryData[project.repository]}/>)}</div>
       </section>
 
