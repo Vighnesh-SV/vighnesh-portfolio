@@ -113,7 +113,7 @@ function App() {
       </section>
 
       <section className="projects section-shell section-pad" id="projects">
-        <div className="section-heading"><span className="section-no">03 / SELECTED WORK</span><h2>Selected<br/><em>work.</em></h2><p className="heading-aside">A selection of projects, experiments and research<br/>exploring different areas of technology.</p></div>
+        <div className="section-heading"><span className="section-no">03 / SELECTED WORK</span><h2>Projects with<br/><em>something to learn.</em></h2><p className="heading-aside">A selection of projects, experiments and research<br/>exploring different areas of technology.</p></div>
         <div className="project-grid">{projects.map((project) => <ProjectCard key={project.repository} project={project} repository={repositoryData[project.repository]}/>)}</div>
       </section>
 
